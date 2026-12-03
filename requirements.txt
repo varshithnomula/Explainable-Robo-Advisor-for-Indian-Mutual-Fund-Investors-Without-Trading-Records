@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+catboost>=1.2
+scikit-learn>=1.4
+requests>=2.31
+yfinance>=0.2.40
+streamlit>=1.40
+pytest>=8
+# CatBoostNN (personalisation) needs PyTorch. CPU build on Windows:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Without it the app still works; personalisation is switched off.

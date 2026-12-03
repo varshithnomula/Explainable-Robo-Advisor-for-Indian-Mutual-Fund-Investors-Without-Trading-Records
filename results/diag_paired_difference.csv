@@ -1,0 +1,4 @@
+baseline,mean_auc_diff(catboost-baseline),ci95_low,ci95_high,months,interval_excludes_zero
+ret_12m,-0.0282,-0.0705,0.019,83,False
+sharpe_12m,-0.0092,-0.0371,0.0373,83,False
+ret_36m,0.0269,0.0042,0.0557,83,True

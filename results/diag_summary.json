@@ -1,0 +1,24 @@
+{
+  "data_source": "real: mfapi.in (AMFI) + Yahoo Finance",
+  "seeds": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "auc": [
+      0.5664,
+      0.5667,
+      0.5704
+    ],
+    "mean": 0.5679,
+    "sd": 0.0018
+  },
+  "label_gap": {
+    "rows_with_full_window": 151209,
+    "rows_without_label": 26648,
+    "share_without_label": 0.1762328961900416,
+    "mean_rank_12m_dropped": 0.4664598082196856,
+    "mean_rank_12m_kept": 0.5394389757830421
+  }
+}
